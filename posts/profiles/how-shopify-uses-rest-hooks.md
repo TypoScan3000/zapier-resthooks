@@ -5,17 +5,17 @@ comments: false
 
 ### [Home](/) > {{ title }}
 
-<div class="quote">We were seeing really complex Shopify add-on setup intructions and our hook subscription mechanism solved that.</div>
+<div class="quote">We were seeing really complex Shopify add-on setup instructions and our hook subscription mechanism solved that.</div>
 
 <iframe width="853" height="480" src="//www.youtube.com/embed/0Vi7n31_pRM?rel=0" frameborder="0" allowfullscreen></iframe>
 
-## About Shopfy
+## About Shopify
 
 Shopify is a powerful ecommerce website solution that allows you to sell online by providing everything you need to create an online store.
 
 ## Case Study
 
-Shopify launches their original API in 2009 in response to developers wanting to integrate with their Shopify online stores. Shopify is a Ruby on Rails shop which made it easy to spin up their original API.
+Shopify launched their original API in 2009 in response to developers wanting to integrate with their Shopify online stores. Shopify is a Ruby on Rails shop which made it easy to spin up their original API.
 
 REST Hooks were added after the original launch. Ecommerce is very real-time so an API that developers had to poll against was a serious drawback. Additionally, because so many Shopify customers are not developers, it had to be very user friendly to set up hook subscriptions. This is what REST Hooks offers.
 
@@ -64,7 +64,7 @@ In addition to the user-facing benefits, Shopify was able to reduce their server
 
 Shopify offers the full gamut of hook subscription management. They have about 12 different hooks developers [can subscribe to](http://docs.shopify.com/api/webhook). They offer endpoints on their REST API to list hook subscriptions, receive counts (useful for verification), and create new webhook subscriptions.
 
-Additionally, Shopify still lets developers and users create REST Hook subscriptions via their user intercace -- an increasingly common pattern for services with large user bases.
+Additionally, Shopify still lets developers and users create REST Hook subscriptions via their user interface -- an increasingly common pattern for services with large user bases.
 
 ## Retries
 

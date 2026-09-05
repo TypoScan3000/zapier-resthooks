@@ -15,9 +15,9 @@ Online work platform for collaboration and project management in one central pla
 
 ## Case Study
 
-Podio built their original REST API right along side their product. Following modern product techniques, their frontend, iOS and Android apps all consume the exact same API that is exposed to 3rd party developers.
+Podio built their original REST API right alongside their product. Following modern product techniques, their frontend, iOS and Android apps all consume the exact same API that is exposed to 3rd party developers.
 
-Even at the beginning, Podio was looking to scale: they implemented REST Hooks and rate limitting with an eye towards the future.
+Even at the beginning, Podio was looking to scale: they implemented REST Hooks and rate limiting with an eye towards the future.
 
 Some of Podio's most useful endpoints are those with filters which also happen to be the most expensive to generate. REST Hooks workaround this limitation. They enable both the data developers want as well as lighter server load.
 
@@ -45,7 +45,7 @@ Let's take a look at the details about how Podio uses REST Hooks.
     <td><i class="icon-check-sign"></i></td>
   </tr>
   <tr>
-    <td><a href="/">Identitiy verification</a> <i class="icon-shield" title="Security feature"></i></td>
+    <td><a href="/">Identity verification</a> <i class="icon-shield" title="Security feature"></i></td>
     <td></td>
   </tr>
   <tr>
@@ -74,18 +74,18 @@ Following Podio's flexible model, there are several "nouns" and "verbs" you can 
 
 ## Intent Verifications
 
-Podio enforces intent when subscribing to new hook endpoints. Every new hook must be verified. A notification will be send to the new hook URL and it is expected to return a special `code` along with a 2xx response.
+Podio enforces intent when subscribing to new hook endpoints. Every new hook must be verified. A notification will be sent to the new hook URL and it is expected to return a special `code` along with a 2xx response.
 
 Over time, hooks must continually respond with 2xx. If there are 50 consecutive non-2xx responses, the hook will become inactive and have to be re-activated either by the user or by the application via a teardown/setup cycle.
 
 ## Skinny Payloads
 
-Podio only sends along a lightweight payload that contains the `id` of the item in question and a webhook `id`. Developers should turn around and call the Podio API to access the full data set. This is a security feature which enforced that developers have valid access tokens to consume hook based content.
+Podio only sends along a lightweight payload that contains the `id` of the item in question and a webhook `id`. Developers should turn around and call the Podio API to access the full data set. This is a security feature which enforces that developers have valid access tokens to consume hook based content.
 
 
 ## Order of Delivery
 
-Podio sends along a webhook `id` which can be used to order incoming requests. Even though order is specified, it's really not required because Podio has skinny payloads. You'll always need to fetch the most recently resprentation of a resource after receiving a hook, making ordering implications moot.
+Podio sends along a webhook `id` which can be used to order incoming requests. Even though order is specified, it's really not required because Podio has skinny payloads. You'll always need to fetch the most recent representation of a resource after receiving a hook, making ordering implications moot.
 
 ## Podio Resources
 

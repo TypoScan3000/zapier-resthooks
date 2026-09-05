@@ -46,7 +46,7 @@ GET     | /api/v1/subscription/:id/     | get a subscription
 PUT     | /api/v1/subscription/:id/     | update a subscription
 DELETE  | /api/v1/subscription/:id/     | delete a subscription
 
-These would simply manipulate the resources like any other REST endpoint, but with the added benefit that subscriptions have one side effect: their existence will cause webhooks be sent to the target URL when an event happens for that account.
+These would simply manipulate the resources like any other REST endpoint, but with the added benefit that subscriptions have one side effect: their existence will cause webhooks to be sent to the target URL when an event happens for that account.
 
 This is an improvement over manually managed webhooks URLs as it gives interested third party applications the opportunity to dynamically create and update integrations that perform in near-real time functions.
 
@@ -75,7 +75,7 @@ We generally recommend some sort of delayed task implementation (we detail more 
 ## Other Topics
 
 1. [Security Best Practices](/docs/security/) - Patterns to verify intent and identity for hooks
-2. [Performance Best Practices](/docs/performance/) - Patterns for ensure your code is performant
+2. [Performance Best Practices](/docs/performance/) - Patterns for ensuring your code is performant
 3. [Delivery Failure & Retries](/docs/retries/) - Patterns to ensure delivery is complete
 4. [Alternatives to REST Hooks](/docs/alternatives/) - Other real-time patterns in use around the web
 

@@ -47,7 +47,7 @@ Let's take a look at how Emma uses REST Hooks.
     <td></td>
   </tr>
   <tr>
-    <td><a href="/">Identitiy verification</a> <i class="icon-shield" title="Security feature"></i></td>
+    <td><a href="/">Identity verification</a> <i class="icon-shield" title="Security feature"></i></td>
     <td></td>
   </tr>
   <tr>
@@ -74,7 +74,7 @@ Emma's REST API supports several methods for interacting with webhooks. Classica
 
 ## Skinny Payloads
 
-Emma sends all their hooks as skinny payloads. This means the hook payload itself simply contains IDs and references back to their REST API. This is a useful security mechanism because it guarentees that the receiver of the hook has a valid API key before allowing access to any sensitive business data.
+Emma sends all their hooks as skinny payloads. This means the hook payload itself simply contains IDs and references back to their REST API. This is a useful security mechanism because it guarantees that the receiver of the hook has a valid API key before allowing access to any sensitive business data.
 
 ## Emma Resources
 

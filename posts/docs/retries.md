@@ -72,11 +72,11 @@ timeout fall into unforeseen circumstances and should be retried, as well.
 
 ### Exponential Back Off
 
-We've covered when a Sender should retry, but how to we keep from
+We've covered when a Sender should retry, but how do we keep from
 retrying indefinitely? If the Sender has hooks being sent frequently to
 a Receiver and it goes dark, the retries will start building up and
-expotentially increase the throughput to the Receiver. Over time the
-number of requests being sent will be increase to the point that the 
+exponentially increase the throughput to the Receiver. Over time the
+number of requests being sent will increase to the point that the 
 Receiver might get so overwhelmed when it comes back up that
 it might go down again. Ahhhh!!!
 
@@ -86,11 +86,11 @@ status codes should trigger retries five seconds later, then thirty
 seconds, five minutes, an hour and so on. The Sender keeps increasing
 the interval since the last failed retry until hooks haven't been
 successful for a certain period of time such as a day. Determining the
-right interval to retry largely depends on the the service level
+right interval to retry largely depends on the service level
 agreement between the Sender and Receiver. After a certain period of
 time or maximum number of retries the subscription may be marked as inactive or removed.
 
-This leaves a lot ambiguity. How do we let the Receiver know when the
+This leaves a lot of ambiguity. How do we let the Receiver know when the
 subscription is cancelled? How do we implement the retry mechanism? Or
 if hooks represent state changes for a resource on the Sender's end how
 can the Receiver make sure that messages received out of order don't
